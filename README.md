@@ -13,24 +13,19 @@ Chuyên ngành: An toàn thông tin
 Dự án tham khảo các tài liệu và mã nguồn từ OWASP IoT Security Verification Standard (ISVS), ESP-IDF và Mbed TLS nhằm xây dựng cơ sở lý thuyết, mô hình hệ thống và các biện pháp giảm thiểu rủi ro trong quản lý khóa.
 
 # Mục tiêu
-
+Phân tích cách khóa bí mật bị lộ trên thiết bị IoT.
+Đề xuất nơi lưu khóa an toàn hơn.
+Liên hệ secure element, flash encryption, debug lock.
 # Nghiên cứu:
 
 
 # Cấu trúc thư mục
 
-Công nghệ và tài liệu tham khảo
-ESP-IDF
-Mbed TLS
-OWASP ISVS
-Git
-GitHub
-
 # Kết quả đạt được
 
-Tài liệu tham khảo
-• OWASP ISVS https://github.com/OWASP/IoT-Security-Verification-Standard-ISVS
-• ESP-IDF https://github.com/espressif/esp-idf
-• Mbed TLS https://github.com/Mbed-TLS/mbedtls
+# Tài liệu tham khảo
+OWASP ISVS https://github.com/OWASP/IoT-Security-Verification-Standard-ISVS
+ESP-IDF https://github.com/espressif/esp-idf
+Mbed TLS https://github.com/Mbed-TLS/mbedtls
 
 *Dự án được thực hiện phục vụ mục đích học tập và nghiên cứu, không nhằm mục đích thương mại.
